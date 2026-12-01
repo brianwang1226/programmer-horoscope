@@ -2,6 +2,7 @@
 // A horoscope that sounds like a real forecast until the last few words:
 // Jupiter enters the on-call week, quiet all week, then the pager goes
 // off 9 times at 3 a.m. on the one night the programmer actually slept.
+// The forecast framing is the joke's shell: a real horoscope until the last few words.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
